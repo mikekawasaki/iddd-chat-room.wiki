@@ -59,7 +59,14 @@
 
 # Modeling
 ## Domain Objects
-diagram
+### actor
+![](https://imgur.com/gQTeDio)
+### usecase per actor
+![](https://imgur.com/F0QHKoB)
+### domain objects
+![](https://imgur.com/LX2k3aH)
+### specification
+![](https://imgur.com/7glk77G)
 
 ## Domain Model
 diagram
