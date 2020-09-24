@@ -57,4 +57,8 @@
   * スレッド内の「メッセージ」の形式は普通の「メッセージ」と変わらないが、「スレッド」にある「メッセージ」にさらに「スレッド」を立てることはできない。 
 
 # Modeling
-modeling diagram
+## Domain Objects
+diagram
+
+## Domain Model
+diagram
